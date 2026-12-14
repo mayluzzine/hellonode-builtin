@@ -18,6 +18,9 @@
   },
   "homepage": "https://github.com/fly-examples/hellonode#readme",
   "dependencies": {
-    "express": "^4.17.1"
+    "express": "^4.22.3"
+  },
+  "devDependencies": {
+    "@flydotio/dockerfile": "^0.7.15"
   }
 }
